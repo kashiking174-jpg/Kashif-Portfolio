@@ -3,50 +3,50 @@ import { ExternalLink, Github } from 'lucide-react';
 
 const projects = [
   {
-    title: 'Nexus Brand Identity',
+    title: 'Luxury Watch Branding',
     category: 'Branding / Logo Design',
-    description: 'A complete brand identity system for a tech startup — logo, color palette, and typography designed for a bold, modern presence.',
-    image: '/images/project1.png',
+    description: 'A premium brand identity for a luxury watch label — elegant logo, refined color palette, and packaging designed to feel timeless.',
+    image: '/images/project-watch.jpg',
     tech: ['Illustrator', 'Photoshop', 'Brand Identity'],
     links: { live: '#', github: '#' }
   },
   {
-    title: 'Aether Social Campaign',
+    title: 'Restaurant Branding',
+    category: 'Branding / Menu Design',
+    description: 'A complete branding package for a modern restaurant, including logo, signage, and menu design with a bold, appetizing visual style.',
+    image: '/images/project-restaurant.jpg',
+    tech: ['Illustrator', 'Photoshop', 'Brand Identity'],
+    links: { live: '#', github: '#' }
+  },
+  {
+    title: 'Social Media Campaign',
     category: 'Social Media Design',
-    description: 'A cohesive social media design campaign with a minimalist dark aesthetic and precise neon accents, built to grow brand engagement.',
-    image: '/images/project2.png',
+    description: 'A cohesive social media design campaign with a sleek, on-brand aesthetic built to grow engagement across every platform.',
+    image: '/images/project-social.jpg',
     tech: ['Canva', 'Photoshop', 'Social Media Design'],
     links: { live: '#', github: '#' }
   },
   {
-    title: 'Quantum Product Reel',
-    category: 'Photo & Video Editing',
-    description: 'A polished product photography and video edit package — color graded stills paired with a dynamic promotional video cut.',
-    image: '/images/project3.png',
-    tech: ['Photo Editing', 'Video Editing', 'Photoshop'],
-    links: { live: '#', github: '#' }
-  },
-  {
-    title: 'Lumina Logo Suite',
+    title: 'Premium Logo Collection',
     category: 'Logo Design',
-    description: 'A minimalist logo suite for a wellness brand — clean geometry, a calming palette, and adaptable marks for every touchpoint.',
-    image: '/images/project1.png',
+    description: 'A curated collection of premium logo marks — clean geometry, versatile compositions, and adaptable identities for every brand.',
+    image: '/images/project-logo.jpg',
     tech: ['Illustrator', 'Logo Design', 'Brand Identity'],
     links: { live: '#', github: '#' }
   },
   {
-    title: 'Vertex Packaging Design',
-    category: 'Packaging / Print Design',
-    description: 'Modern packaging design for a boutique product line, balancing bold typography with elegant, print-ready layouts.',
-    image: '/images/project2.png',
+    title: 'Business Card & Stationery',
+    category: 'Print Design',
+    description: 'A refined business card and stationery suite — letterhead, envelopes, and cards designed for a polished, professional presence.',
+    image: '/images/project-stationery.jpg',
     tech: ['Illustrator', 'Photoshop', 'Print Design'],
     links: { live: '#', github: '#' }
   },
   {
-    title: 'Horizon Poster Series',
+    title: 'Creative Poster Design',
     category: 'Poster / Event Design',
-    description: 'A striking poster series for a music and arts event, using layered typography and vivid color to command attention.',
-    image: '/images/project3.png',
+    description: 'A striking poster design for a creative event, using bold typography and vivid color to command attention at every scale.',
+    image: '/images/project-poster.jpg',
     tech: ['Photoshop', 'Illustrator', 'Poster Design'],
     links: { live: '#', github: '#' }
   }
