@@ -47,9 +47,9 @@ export function Hero() {
           transition={{ duration: 0.8, delay: 0.4 }}
           className="text-5xl md:text-7xl lg:text-8xl font-serif font-bold text-foreground leading-tight mb-6"
         >
-          Crafting Visual <br />
+          Designing Brands <br />
           <span className="text-transparent bg-clip-text bg-gradient-to-r from-primary to-accent text-glow">
-            Excellence
+            That Stand Out
           </span>
         </motion.h1>
 
@@ -68,10 +68,8 @@ export function Hero() {
           transition={{ duration: 0.8, delay: 0.6 }}
           className="text-lg md:text-xl text-muted-foreground max-w-2xl mb-12 font-light"
         >
-          I am Kashif Abbas, a passionate Graphic Designer specializing in
-          branding, logo design, social media design, photo editing and video
-          editing. I create modern, clean and professional visuals that help
-          businesses grow.
+          I create modern logos, brand identities, social media graphics,
+          photo edits, and creative visuals that help businesses grow.
         </motion.p>
 
         <motion.div

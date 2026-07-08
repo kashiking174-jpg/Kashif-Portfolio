@@ -52,18 +52,15 @@ export function About() {
                 Designing the <span className="text-primary text-glow">Future</span>
               </h2>
               <p className="text-muted-foreground text-lg leading-relaxed">
-                I am a passionate Graphic Designer specializing in branding, logo
-                design, social media design, photo editing and video editing. I
-                create modern, clean and professional visuals that help
-                businesses grow.
+                I'm Kashif Abbas, a passionate Graphic Designer based in
+                Islamabad, Pakistan. I specialize in branding, logo design,
+                social media design, photo editing, and video editing.
               </p>
             </div>
             
             <p className="text-muted-foreground text-lg leading-relaxed">
-              Based in Islamabad, Pakistan, I partner with brands and creators to
-              turn ideas into striking visual identities. I believe great design
-              is invisible in its complexity but unmistakable in how it makes
-              people feel.
+              My goal is to create clean, modern, and impactful designs that
+              leave a lasting impression.
             </p>
 
             <div className="grid grid-cols-3 gap-6 pt-6 border-t border-primary/20">
