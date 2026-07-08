@@ -1,5 +1,5 @@
 import { motion } from 'framer-motion';
-import { ArrowDown, Palette, Camera, Layers } from 'lucide-react';
+import { ArrowDown, Palette, Camera, Layers, Download } from 'lucide-react';
 
 export function Hero() {
   return (
@@ -91,6 +91,14 @@ export function Hero() {
             className="px-8 py-4 glass-panel text-foreground font-bold uppercase tracking-widest rounded hover:bg-primary/10 transition-all duration-300"
           >
             Initiate Contact
+          </a>
+          <a
+            href="/cv/kashif-abbas-cv.pdf"
+            download
+            className="px-8 py-4 glass-panel text-primary font-bold uppercase tracking-widest rounded border border-primary/40 hover:bg-primary/10 hover:shadow-[0_0_20px_rgba(0,240,255,0.25)] transition-all duration-300 flex items-center gap-3"
+          >
+            <Download size={18} />
+            Download CV
           </a>
         </motion.div>
 
