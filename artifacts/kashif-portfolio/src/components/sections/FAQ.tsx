@@ -5,6 +5,7 @@ import {
   AccordionItem,
   AccordionTrigger,
 } from '@/components/ui/accordion';
+import { RevealText } from '@/components/effects/RevealText';
 
 const faqs = [
   {
@@ -36,7 +37,7 @@ const faqs = [
 
 export function FAQ() {
   return (
-    <section id="faq" className="py-24 relative overflow-hidden">
+    <section id="faq" className="py-28 md:py-36 relative overflow-hidden">
       <div className="bg-glow-blob w-[500px] h-[500px] bg-primary/10 top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2" />
 
       <div className="container mx-auto px-6 relative z-10">
@@ -48,7 +49,9 @@ export function FAQ() {
           className="text-center mb-16"
         >
           <h2 className="text-3xl md:text-5xl font-serif font-bold mb-6">
-            Frequently Asked <span className="text-primary text-glow">Questions</span>
+            <RevealText>
+              Frequently Asked <span className="text-primary text-glow">Questions</span>
+            </RevealText>
           </h2>
           <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
             Answers to the questions clients ask most before starting a

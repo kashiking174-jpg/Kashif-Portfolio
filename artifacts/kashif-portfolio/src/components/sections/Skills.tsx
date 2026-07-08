@@ -1,4 +1,5 @@
 import { motion } from 'framer-motion';
+import { RevealText } from '@/components/effects/RevealText';
 
 const skills = [
   { category: 'Design Tools', items: ['Adobe Photoshop', 'Adobe Illustrator', 'Canva', 'Figma'] },
@@ -8,7 +9,7 @@ const skills = [
 
 export function Skills() {
   return (
-    <section id="skills" className="py-24 relative overflow-hidden">
+    <section id="skills" className="py-28 md:py-36 relative overflow-hidden">
       {/* Decorative background grid */}
       <div className="absolute inset-0 bg-grid-pattern opacity-30 mask-image-linear-to-b" />
       
@@ -21,7 +22,9 @@ export function Skills() {
           className="text-center mb-16"
         >
           <h2 className="text-3xl md:text-5xl font-serif font-bold mb-6">
-            Creative <span className="text-primary text-glow">Arsenal</span>
+            <RevealText>
+              Creative <span className="text-primary text-glow">Arsenal</span>
+            </RevealText>
           </h2>
           <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
             A curated toolkit of design software and disciplines, mastered to 

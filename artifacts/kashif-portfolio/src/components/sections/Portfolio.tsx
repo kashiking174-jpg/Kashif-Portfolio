@@ -1,5 +1,6 @@
 import { motion } from 'framer-motion';
 import { ExternalLink, Github } from 'lucide-react';
+import { RevealText } from '@/components/effects/RevealText';
 
 const projects = [
   {
@@ -54,7 +55,7 @@ const projects = [
 
 export function Portfolio() {
   return (
-    <section id="portfolio" className="py-24 relative">
+    <section id="portfolio" className="py-28 md:py-36 relative">
       <div className="bg-glow-blob w-[600px] h-[600px] bg-accent/10 right-0 top-1/2 -translate-y-1/2" />
       
       <div className="container mx-auto px-6 relative z-10">
@@ -66,7 +67,9 @@ export function Portfolio() {
           className="mb-16 md:mb-24"
         >
           <h2 className="text-3xl md:text-5xl font-serif font-bold mb-6">
-            Selected <span className="text-primary text-glow">Works</span>
+            <RevealText>
+              Selected <span className="text-primary text-glow">Works</span>
+            </RevealText>
           </h2>
           <p className="text-lg text-muted-foreground max-w-2xl">
             A showcase of branding projects, social media campaigns, and 

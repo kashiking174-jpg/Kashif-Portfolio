@@ -2,6 +2,7 @@ import { motion } from 'framer-motion';
 import { Mail, MapPin, Phone, Instagram, Send } from 'lucide-react';
 import { useState } from 'react';
 import { useToast } from '@/hooks/use-toast';
+import { RevealText } from '@/components/effects/RevealText';
 
 export function Contact() {
   const { toast } = useToast();
@@ -26,7 +27,7 @@ export function Contact() {
   };
 
   return (
-    <section id="contact" className="py-24 relative overflow-hidden">
+    <section id="contact" className="py-28 md:py-36 relative overflow-hidden">
       <div className="absolute inset-0 bg-grid-pattern opacity-20" />
       <div className="bg-glow-blob w-[500px] h-[500px] bg-primary/10 bottom-0 left-0" />
       
@@ -41,7 +42,9 @@ export function Contact() {
           >
             <div>
               <h2 className="text-3xl md:text-5xl font-serif font-bold mb-6">
-                Establish <span className="text-primary text-glow">Connection</span>
+                <RevealText>
+                  Establish <span className="text-primary text-glow">Connection</span>
+                </RevealText>
               </h2>
               <p className="text-lg text-muted-foreground">
                 Currently open to new projects, collaborations, and creative

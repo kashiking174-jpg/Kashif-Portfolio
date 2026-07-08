@@ -1,5 +1,6 @@
 import { motion } from 'framer-motion';
 import { Palette, PenTool, Sparkles, Share2, ImageIcon, Video } from 'lucide-react';
+import { RevealText } from '@/components/effects/RevealText';
 
 const services = [
   {
@@ -55,14 +56,16 @@ const itemVariants = {
 
 export function Services() {
   return (
-    <section id="services" className="py-24 relative">
+    <section id="services" className="py-28 md:py-36 relative">
       <div className="bg-glow-blob w-[800px] h-[800px] bg-primary/5 top-0 left-1/2 -translate-x-1/2" />
       
       <div className="container mx-auto px-6 relative z-10">
         <div className="mb-16 md:mb-24 flex flex-col md:flex-row md:items-end justify-between gap-6">
           <div className="max-w-2xl">
             <h2 className="text-3xl md:text-5xl font-serif font-bold mb-6">
-              Core <span className="text-primary text-glow">Capabilities</span>
+              <RevealText>
+                Core <span className="text-primary text-glow">Capabilities</span>
+              </RevealText>
             </h2>
             <p className="text-lg text-muted-foreground">
               Comprehensive design solutions crafted with precision. 

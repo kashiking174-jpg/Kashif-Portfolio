@@ -1,18 +1,31 @@
-import { motion } from 'framer-motion';
+import { useRef } from 'react';
+import { motion, useScroll, useTransform } from 'framer-motion';
 import { ArrowDown, Palette, Camera, Layers, Download } from 'lucide-react';
+import { RevealText } from '@/components/effects/RevealText';
 
 export function Hero() {
+  const sectionRef = useRef<HTMLElement>(null);
+  const { scrollYProgress } = useScroll({
+    target: sectionRef,
+    offset: ['start start', 'end start'],
+  });
+  const blobOneY = useTransform(scrollYProgress, [0, 1], ['0%', '40%']);
+  const blobTwoY = useTransform(scrollYProgress, [0, 1], ['0%', '-30%']);
+  const gridY = useTransform(scrollYProgress, [0, 1], ['0%', '15%']);
+  const contentOpacity = useTransform(scrollYProgress, [0, 0.8], [1, 0]);
+
   return (
     <section
+      ref={sectionRef}
       id="top"
       className="relative min-h-screen flex items-center justify-center pt-20 overflow-hidden"
     >
       {/* Background Elements */}
-      <div className="absolute inset-0 bg-grid-pattern opacity-40" />
-      <div className="bg-glow-blob w-[500px] h-[500px] bg-primary/20 top-1/2 left-1/4 -translate-y-1/2 -translate-x-1/2" />
-      <div className="bg-glow-blob w-[600px] h-[600px] bg-accent/10 bottom-0 right-0 translate-x-1/3 translate-y-1/3" />
+      <motion.div style={{ y: gridY }} className="absolute inset-0 bg-grid-pattern opacity-40" />
+      <motion.div style={{ y: blobOneY }} className="bg-glow-blob w-[500px] h-[500px] bg-primary/20 top-1/2 left-1/4 -translate-y-1/2 -translate-x-1/2" />
+      <motion.div style={{ y: blobTwoY }} className="bg-glow-blob w-[600px] h-[600px] bg-accent/10 bottom-0 right-0 translate-x-1/3 translate-y-1/3" />
 
-      <div className="container mx-auto px-6 relative z-10 flex flex-col items-center text-center">
+      <motion.div style={{ opacity: contentOpacity }} className="container mx-auto px-6 relative z-10 flex flex-col items-center text-center">
         <motion.div
           initial={{ opacity: 0, scale: 0.85 }}
           animate={{ opacity: 1, scale: 1 }}
@@ -41,17 +54,16 @@ export function Hero() {
           </span>
         </motion.div>
 
-        <motion.h1
-          initial={{ opacity: 0, y: 30 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.8, delay: 0.4 }}
-          className="text-5xl md:text-7xl lg:text-8xl font-serif font-bold text-foreground leading-tight mb-6"
-        >
-          Designing Brands <br />
-          <span className="text-transparent bg-clip-text bg-gradient-to-r from-primary to-accent text-glow">
-            That Stand Out
-          </span>
-        </motion.h1>
+        <h1 className="text-5xl md:text-7xl lg:text-8xl font-serif font-bold text-foreground leading-tight mb-6">
+          <RevealText delay={0.3}>
+            Designing Brands
+          </RevealText>
+          <RevealText delay={0.45}>
+            <span className="text-transparent bg-clip-text bg-gradient-to-r from-primary to-accent text-glow">
+              That Stand Out
+            </span>
+          </RevealText>
+        </h1>
 
         <motion.p
           initial={{ opacity: 0, y: 30 }}
@@ -80,20 +92,20 @@ export function Hero() {
         >
           <a
             href="#portfolio"
-            className="px-8 py-4 bg-primary text-background font-bold uppercase tracking-widest rounded shadow-[0_0_20px_rgba(0,240,255,0.3)] hover:shadow-[0_0_40px_rgba(0,240,255,0.6)] hover:bg-white transition-all duration-300"
+            className="btn-glow-hover px-8 py-4 bg-primary text-background font-bold uppercase tracking-widest rounded shadow-[0_0_20px_rgba(0,240,255,0.3)] hover:shadow-[0_0_40px_rgba(0,240,255,0.6)] hover:bg-white transition-all duration-300"
           >
             View Projects
           </a>
           <a
             href="#contact"
-            className="px-8 py-4 glass-panel text-foreground font-bold uppercase tracking-widest rounded hover:bg-primary/10 transition-all duration-300"
+            className="btn-glow-hover px-8 py-4 glass-panel text-foreground font-bold uppercase tracking-widest rounded hover:bg-primary/10 transition-all duration-300"
           >
             Initiate Contact
           </a>
           <a
             href="/cv/kashif-abbas-cv.pdf"
             download
-            className="px-8 py-4 glass-panel text-primary font-bold uppercase tracking-widest rounded border border-primary/40 hover:bg-primary/10 hover:shadow-[0_0_20px_rgba(0,240,255,0.25)] transition-all duration-300 flex items-center gap-3"
+            className="btn-glow-hover px-8 py-4 glass-panel text-primary font-bold uppercase tracking-widest rounded border border-primary/40 hover:bg-primary/10 hover:shadow-[0_0_20px_rgba(0,240,255,0.25)] transition-all duration-300 flex items-center gap-3"
           >
             <Download size={18} />
             Download CV
@@ -124,7 +136,7 @@ export function Hero() {
         >
           <Layers size={20} />
         </motion.div>
-      </div>
+      </motion.div>
 
       <motion.div
         initial={{ opacity: 0 }}

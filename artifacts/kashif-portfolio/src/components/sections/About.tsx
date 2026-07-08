@@ -1,4 +1,5 @@
 import { motion } from 'framer-motion';
+import { RevealText } from '@/components/effects/RevealText';
 
 const stats = [
   { value: '05+', label: 'Years Experience' },
@@ -8,7 +9,7 @@ const stats = [
 
 export function About() {
   return (
-    <section id="about" className="py-24 relative overflow-hidden">
+    <section id="about" className="py-28 md:py-36 relative overflow-hidden">
       <div className="container mx-auto px-6">
         <div className="flex flex-col lg:flex-row gap-16 items-center">
           <motion.div
@@ -49,7 +50,9 @@ export function About() {
           >
             <div>
               <h2 className="text-3xl md:text-5xl font-serif font-bold text-foreground mb-4">
-                Designing the <span className="text-primary text-glow">Future</span>
+                <RevealText>
+                  Designing the <span className="text-primary text-glow">Future</span>
+                </RevealText>
               </h2>
               <p className="text-muted-foreground text-lg leading-relaxed">
                 I'm Kashif Abbas, a passionate Graphic Designer based in

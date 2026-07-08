@@ -1,6 +1,7 @@
 import { motion } from 'framer-motion';
 import { Quote } from 'lucide-react';
 import { Avatar, AvatarFallback } from '@/components/ui/avatar';
+import { RevealText } from '@/components/effects/RevealText';
 
 const testimonials = [
   {
@@ -28,7 +29,7 @@ const testimonials = [
 
 export function Testimonials() {
   return (
-    <section id="testimonials" className="py-24 relative overflow-hidden">
+    <section id="testimonials" className="py-28 md:py-36 relative overflow-hidden">
       <div className="absolute inset-0 bg-grid-pattern opacity-20" />
 
       <div className="container mx-auto px-6 relative z-10">
@@ -40,7 +41,9 @@ export function Testimonials() {
           className="text-center mb-16 md:mb-24"
         >
           <h2 className="text-3xl md:text-5xl font-serif font-bold mb-6">
-            Client <span className="text-primary text-glow">Testimonials</span>
+            <RevealText>
+              Client <span className="text-primary text-glow">Testimonials</span>
+            </RevealText>
           </h2>
           <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
             What clients say after working together on their branding and

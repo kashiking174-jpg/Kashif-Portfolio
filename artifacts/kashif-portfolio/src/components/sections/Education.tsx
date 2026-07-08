@@ -1,5 +1,6 @@
 import { motion } from 'framer-motion';
 import { GraduationCap } from 'lucide-react';
+import { RevealText } from '@/components/effects/RevealText';
 
 const education = [
   {
@@ -27,7 +28,7 @@ const education = [
 
 export function Education() {
   return (
-    <section id="education" className="py-24 relative overflow-hidden">
+    <section id="education" className="py-28 md:py-36 relative overflow-hidden">
       <div className="bg-glow-blob w-[500px] h-[500px] bg-accent/10 bottom-0 right-0 translate-x-1/3" />
 
       <div className="container mx-auto px-6 relative z-10">
@@ -39,7 +40,9 @@ export function Education() {
           className="mb-16 md:mb-24 max-w-2xl"
         >
           <h2 className="text-3xl md:text-5xl font-serif font-bold mb-6">
-            Education &amp; <span className="text-primary text-glow">Training</span>
+            <RevealText>
+              Education &amp; <span className="text-primary text-glow">Training</span>
+            </RevealText>
           </h2>
           <p className="text-lg text-muted-foreground">
             The foundation and continued learning behind every design

@@ -1,5 +1,6 @@
 import { motion } from 'framer-motion';
 import { Briefcase } from 'lucide-react';
+import { RevealText } from '@/components/effects/RevealText';
 
 const experience = [
   {
@@ -27,7 +28,7 @@ const experience = [
 
 export function Experience() {
   return (
-    <section id="experience" className="py-24 relative overflow-hidden">
+    <section id="experience" className="py-28 md:py-36 relative overflow-hidden">
       <div className="bg-glow-blob w-[600px] h-[600px] bg-primary/10 top-0 left-0 -translate-x-1/2" />
 
       <div className="container mx-auto px-6 relative z-10">
@@ -39,7 +40,9 @@ export function Experience() {
           className="mb-16 md:mb-24 max-w-2xl"
         >
           <h2 className="text-3xl md:text-5xl font-serif font-bold mb-6">
-            Work <span className="text-primary text-glow">Experience</span>
+            <RevealText>
+              Work <span className="text-primary text-glow">Experience</span>
+            </RevealText>
           </h2>
           <p className="text-lg text-muted-foreground">
             A track record of delivering creative work that helps brands
