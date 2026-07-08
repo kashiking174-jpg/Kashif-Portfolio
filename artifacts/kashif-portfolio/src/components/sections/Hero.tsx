@@ -14,6 +14,22 @@ export function Hero() {
 
       <div className="container mx-auto px-6 relative z-10 flex flex-col items-center text-center">
         <motion.div
+          initial={{ opacity: 0, scale: 0.85 }}
+          animate={{ opacity: 1, scale: 1 }}
+          transition={{ duration: 0.8, delay: 0.1 }}
+          className="relative w-32 h-32 md:w-40 md:h-40 mb-8"
+        >
+          <div className="absolute -inset-2 rounded-full bg-primary/30 blur-xl" />
+          <div className="relative w-full h-full rounded-full overflow-hidden glass-panel border-2 border-primary/40 shadow-[0_0_30px_rgba(0,240,255,0.35)]">
+            <img
+              src="/images/kashif-profile.jpeg"
+              alt="Kashif Abbas"
+              className="w-full h-full object-cover"
+            />
+          </div>
+        </motion.div>
+
+        <motion.div
           initial={{ opacity: 0, y: 30 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8, delay: 0.2 }}

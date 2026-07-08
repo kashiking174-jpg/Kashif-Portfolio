@@ -19,30 +19,19 @@ export function About() {
             className="flex-1 w-full"
           >
             <div className="relative aspect-square max-w-md mx-auto lg:mx-0">
-              {/* Abstract Representation of the Developer */}
-              <div className="absolute inset-0 glass-panel rounded-3xl overflow-hidden border-primary/30 z-10 flex items-center justify-center bg-gradient-to-br from-background/80 to-background/20">
+              {/* Profile Photo */}
+              <div className="absolute inset-0 glass-panel rounded-3xl overflow-hidden border-primary/30 z-10 bg-gradient-to-br from-background/80 to-background/20">
+                <img
+                  src="/images/kashif-profile.jpeg"
+                  alt="Kashif Abbas"
+                  className="absolute inset-0 w-full h-full object-cover"
+                />
                 <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_center,rgba(0,240,255,0.15)_0%,transparent_70%)]" />
-                <div className="grid grid-cols-3 gap-4 p-8 w-full h-full opacity-30">
-                  {Array.from({ length: 9 }).map((_, i) => (
-                    <motion.div
-                      key={i}
-                      initial={{ opacity: 0.2 }}
-                      animate={{ opacity: [0.2, 0.8, 0.2] }}
-                      transition={{
-                        duration: 3,
-                        repeat: Infinity,
-                        delay: i * 0.2,
-                        ease: 'easeInOut',
-                      }}
-                      className="bg-primary rounded-md"
-                    />
-                  ))}
-                </div>
-                <div className="absolute inset-0 flex flex-col items-center justify-center backdrop-blur-[2px]">
-                   <span className="text-6xl font-serif font-bold text-transparent bg-clip-text bg-gradient-to-b from-white to-primary/50 text-glow">
-                     KA.
-                   </span>
-                   <span className="mt-4 text-xs tracking-[0.3em] text-primary uppercase">Brand Identity</span>
+                <div className="absolute inset-x-0 bottom-0 p-6 bg-gradient-to-t from-background/90 to-transparent">
+                  <span className="text-2xl font-serif font-bold text-white text-glow">
+                    Kashif Abbas
+                  </span>
+                  <div className="mt-1 text-xs tracking-[0.3em] text-primary uppercase">Brand Identity</div>
                 </div>
               </div>
               {/* Decorative elements behind */}
