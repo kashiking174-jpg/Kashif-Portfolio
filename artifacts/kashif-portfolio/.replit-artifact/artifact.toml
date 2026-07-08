@@ -1,0 +1,27 @@
+kind = "web"
+previewPath = "/"
+title = "Kashif Abbas Portfolio"
+version = "1.0.0"
+id = "artifacts/kashif-portfolio"
+router = "path"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 20577
+
+[services.development]
+run = "pnpm --filter @workspace/kashif-portfolio run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/kashif-portfolio", "run", "build" ]
+serve = "static"
+publicDir = "artifacts/kashif-portfolio/dist/public"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "20577"
+BASE_PATH = "/"
