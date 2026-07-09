@@ -19,8 +19,8 @@ export function Contact() {
       form.reset();
       
       toast({
-        title: "Transmission Successful",
-        description: "Your message has been dispatched to my network. I will respond shortly.",
+        title: "Message Sent Successfully",
+        description: "Your message has been received. I will get back to you with a strategy shortly.",
         className: "glass-panel border-primary text-foreground",
       });
     }, 1500);
@@ -43,13 +43,13 @@ export function Contact() {
             <div>
               <h2 className="text-3xl md:text-5xl font-serif font-bold mb-6">
                 <RevealText>
-                  Establish <span className="text-primary text-glow">Connection</span>
+                  Let&apos;s <span className="text-primary text-glow">Grow Together</span>
                 </RevealText>
               </h2>
               <p className="text-lg text-muted-foreground">
-                Currently open to new projects, collaborations, and creative
-                briefs. Whether you have a question or just want to say hi, my
-                inbox is always monitored.
+                Currently open to new digital marketing projects, campaigns,
+                and collaborations. Whether you want to grow on social media,
+                launch ads, or improve your SEO — let&apos;s talk.
               </p>
             </div>
 
@@ -116,7 +116,7 @@ export function Contact() {
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
                   <div className="space-y-2">
                     <label htmlFor="name" className="text-sm tracking-widest uppercase text-muted-foreground block">
-                      Identifier
+                      Your Name
                     </label>
                     <input
                       type="text"
@@ -128,7 +128,7 @@ export function Contact() {
                   </div>
                   <div className="space-y-2">
                     <label htmlFor="email" className="text-sm tracking-widest uppercase text-muted-foreground block">
-                      Return Address
+                      Email Address
                     </label>
                     <input
                       type="email"
@@ -142,27 +142,27 @@ export function Contact() {
 
                 <div className="space-y-2">
                   <label htmlFor="subject" className="text-sm tracking-widest uppercase text-muted-foreground block">
-                    Protocol / Subject
+                    Subject
                   </label>
                   <input
                     type="text"
                     id="subject"
                     required
                     className="w-full bg-background/50 border border-border rounded-lg px-4 py-3 text-foreground focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary transition-all placeholder:text-muted-foreground/50"
-                    placeholder="Project Inquiry"
+                    placeholder="e.g. Facebook Ads Inquiry"
                   />
                 </div>
 
                 <div className="space-y-2">
                   <label htmlFor="message" className="text-sm tracking-widest uppercase text-muted-foreground block">
-                    Payload
+                    Message
                   </label>
                   <textarea
                     id="message"
                     required
                     rows={5}
                     className="w-full bg-background/50 border border-border rounded-lg px-4 py-3 text-foreground focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary transition-all resize-none placeholder:text-muted-foreground/50"
-                    placeholder="Describe your requirements..."
+                    placeholder="Tell me about your business and marketing goals..."
                   />
                 </div>
 
@@ -174,11 +174,11 @@ export function Contact() {
                   {isSubmitting ? (
                     <>
                       <span className="w-5 h-5 border-2 border-background border-t-transparent rounded-full animate-spin" />
-                      Transmitting...
+                      Sending...
                     </>
                   ) : (
                     <>
-                      Transmit Data <Send size={18} />
+                      Send Message <Send size={18} />
                     </>
                   )}
                 </button>

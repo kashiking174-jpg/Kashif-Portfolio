@@ -9,29 +9,29 @@ import { RevealText } from '@/components/effects/RevealText';
 
 const faqs = [
   {
-    question: 'What design services do you offer?',
+    question: 'What digital marketing services do you offer?',
     answer:
-      'I offer graphic design, logo design, brand identity, social media design, photo editing, and video editing services tailored to help businesses build a strong visual presence.',
+      'I offer social media marketing, Facebook & Instagram Ads, Google Ads, SEO, content marketing, and email marketing — tailored to help businesses grow their online presence and generate quality leads.',
   },
   {
-    question: 'What is your typical turnaround time?',
+    question: 'How quickly will I see results from digital marketing?',
     answer:
-      'Turnaround depends on project scope, but most logo and branding projects are delivered within 3-7 days, while social media packages and photo/video edits are typically completed within 1-3 days.',
+      'Paid advertising campaigns (Facebook Ads, Google Ads) can deliver results within days. SEO and content marketing are longer-term strategies, typically showing measurable improvements within 2-3 months of consistent work.',
   },
   {
-    question: 'What software do you use?',
+    question: 'What platforms do you work with?',
     answer:
-      'I primarily work in Adobe Photoshop, Adobe Illustrator, Canva, and Figma to design, edit, and prototype visuals across print and digital formats.',
+      'I work across Meta Ads Manager, Google Ads, Google Analytics, Instagram, Facebook, TikTok, LinkedIn, and use tools like Canva and Adobe Photoshop for content creation.',
   },
   {
-    question: 'Do you offer revisions?',
+    question: 'Do you provide campaign reports?',
     answer:
-      'Yes, every project includes revision rounds to make sure the final design matches your vision and brand requirements.',
+      'Yes, every campaign includes regular performance reports covering key metrics like reach, impressions, click-through rate, conversions, and return on ad spend (ROAS), so you always know how your budget is performing.',
   },
   {
     question: 'How can I get started on a project?',
     answer:
-      "Reach out via the contact form, email, or Instagram with your project details, and I'll get back to you with a plan, timeline, and quote.",
+      "Reach out via the contact form, email, or Instagram with a brief about your business and goals, and I'll get back to you with a strategy overview, timeline, and pricing.",
   },
 ];
 
@@ -55,7 +55,7 @@ export function FAQ() {
           </h2>
           <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
             Answers to the questions clients ask most before starting a
-            project.
+            digital marketing project.
           </p>
         </motion.div>
 

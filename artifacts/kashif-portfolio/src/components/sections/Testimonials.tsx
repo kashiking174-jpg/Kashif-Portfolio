@@ -6,23 +6,23 @@ import { RevealText } from '@/components/effects/RevealText';
 const testimonials = [
   {
     name: 'Ahmed Raza',
-    role: 'Founder, Nexus Watches',
+    role: 'CEO, Nexus Retail',
     quote:
-      'Kashif delivered a brand identity that instantly elevated how our product is perceived. Clean, modern, and exactly on-brief.',
+      'Kashif ran our Facebook ad campaigns and cut our cost-per-lead in half within the first month. The targeting and creative strategy were exactly what our business needed.',
     initials: 'AR',
   },
   {
     name: 'Sara Khan',
-    role: 'Marketing Lead, Bistro House',
+    role: 'Marketing Director, Bistro House',
     quote:
-      'Our social media engagement grew noticeably after Kashif redesigned our content templates. Professional and fast turnaround.',
+      'Our Instagram following grew by over 3,000 in 90 days and engagement went through the roof. Kashif\'s content strategy and consistency made all the difference.',
     initials: 'SK',
   },
   {
     name: 'Bilal Ahmed',
-    role: 'Owner, Vertex Studio',
+    role: 'Founder, Vertex Solutions',
     quote:
-      'From logo design to business stationery, every deliverable felt premium and cohesive. Highly recommended for branding work.',
+      'The SEO work Kashif did for our website brought us to the first page of Google for our key terms. We\'re now getting consistent organic leads every week.',
     initials: 'BA',
   },
 ];
@@ -46,8 +46,8 @@ export function Testimonials() {
             </RevealText>
           </h2>
           <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
-            What clients say after working together on their branding and
-            design projects.
+            What clients say after working together on their digital marketing
+            campaigns and growth strategies.
           </p>
         </motion.div>
 

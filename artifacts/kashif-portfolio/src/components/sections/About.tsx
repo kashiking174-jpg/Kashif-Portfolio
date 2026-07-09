@@ -2,8 +2,8 @@ import { motion } from 'framer-motion';
 import { RevealText } from '@/components/effects/RevealText';
 
 const stats = [
-  { value: '05+', label: 'Years Experience' },
-  { value: '150+', label: 'Designs Delivered' },
+  { value: '03+', label: 'Years Experience' },
+  { value: '50+', label: 'Campaigns Launched' },
   { value: '100%', label: 'Client Satisfaction' },
 ];
 
@@ -32,7 +32,7 @@ export function About() {
                   <span className="text-2xl font-serif font-bold text-white text-glow">
                     Kashif Abbas
                   </span>
-                  <div className="mt-1 text-xs tracking-[0.3em] text-primary uppercase">Brand Identity</div>
+                  <div className="mt-1 text-xs tracking-[0.3em] text-primary uppercase">Digital Marketing</div>
                 </div>
               </div>
               {/* Decorative elements behind */}
@@ -51,19 +51,21 @@ export function About() {
             <div>
               <h2 className="text-3xl md:text-5xl font-serif font-bold text-foreground mb-4">
                 <RevealText>
-                  Designing the <span className="text-primary text-glow">Future</span>
+                  Growing Your Brand <span className="text-primary text-glow">Online</span>
                 </RevealText>
               </h2>
               <p className="text-muted-foreground text-lg leading-relaxed">
-                I'm Kashif Abbas, a passionate Graphic Designer based in
-                Islamabad, Pakistan. I specialize in branding, logo design,
-                social media design, photo editing, and video editing.
+                I am Kashif Abbas, a Digital Marketing Specialist based in
+                Islamabad, Pakistan. I help brands increase their online presence,
+                generate quality leads, and improve sales through strategic
+                digital marketing campaigns.
               </p>
             </div>
             
             <p className="text-muted-foreground text-lg leading-relaxed">
-              My goal is to create clean, modern, and impactful designs that
-              leave a lasting impression.
+              From paid advertising and SEO to content strategy and social media
+              management, I deliver data-driven results that move the needle for
+              businesses of all sizes.
             </p>
 
             <div className="grid grid-cols-3 gap-6 pt-6 border-t border-primary/20">

@@ -1,6 +1,6 @@
 import { useRef } from 'react';
 import { motion, useScroll, useTransform } from 'framer-motion';
-import { ArrowDown, Palette, Camera, Layers, Download } from 'lucide-react';
+import { ArrowDown, TrendingUp, Target, BarChart2, Download } from 'lucide-react';
 import { RevealText } from '@/components/effects/RevealText';
 
 export function Hero() {
@@ -56,11 +56,11 @@ export function Hero() {
 
         <h1 className="text-5xl md:text-7xl lg:text-8xl font-serif font-bold text-foreground leading-tight mb-6">
           <RevealText delay={0.3}>
-            Designing Brands
+            Growing Businesses
           </RevealText>
           <RevealText delay={0.45}>
             <span className="text-transparent bg-clip-text bg-gradient-to-r from-primary to-accent text-glow">
-              That Stand Out
+              Through Digital Marketing
             </span>
           </RevealText>
         </h1>
@@ -71,7 +71,7 @@ export function Hero() {
           transition={{ duration: 0.8, delay: 0.5 }}
           className="text-base md:text-lg text-primary/90 max-w-2xl mb-6 font-medium tracking-wide uppercase"
         >
-          Graphic Designer &middot; Branding Specialist &middot; Photo &amp; Video Editor
+          Digital Marketing Specialist &middot; Performance Marketing &middot; Social Media
         </motion.p>
 
         <motion.p
@@ -80,8 +80,8 @@ export function Hero() {
           transition={{ duration: 0.8, delay: 0.6 }}
           className="text-lg md:text-xl text-muted-foreground max-w-2xl mb-12 font-light"
         >
-          I create modern logos, brand identities, social media graphics,
-          photo edits, and creative visuals that help businesses grow.
+          I help businesses grow online with social media marketing, Facebook &amp; Instagram ads,
+          content strategy, branding, SEO, and performance marketing.
         </motion.p>
 
         <motion.div
@@ -112,13 +112,13 @@ export function Hero() {
           </a>
         </motion.div>
 
-        {/* Floating elements representing code/design */}
+        {/* Floating elements representing digital marketing */}
         <motion.div
           animate={{ y: [0, -15, 0] }}
           transition={{ duration: 4, repeat: Infinity, ease: 'easeInOut' }}
           className="absolute top-1/4 left-[10%] hidden lg:flex w-16 h-16 glass-panel rounded-2xl items-center justify-center text-primary border-primary/30"
         >
-          <Palette size={24} />
+          <TrendingUp size={24} />
         </motion.div>
         
         <motion.div
@@ -126,7 +126,7 @@ export function Hero() {
           transition={{ duration: 5, repeat: Infinity, ease: 'easeInOut', delay: 1 }}
           className="absolute bottom-1/3 right-[10%] hidden lg:flex w-20 h-20 glass-panel rounded-2xl items-center justify-center text-accent border-accent/30"
         >
-          <Camera size={32} />
+          <Target size={32} />
         </motion.div>
 
         <motion.div
@@ -134,7 +134,7 @@ export function Hero() {
           transition={{ duration: 3.5, repeat: Infinity, ease: 'easeInOut', delay: 0.5 }}
           className="absolute top-1/3 right-[20%] hidden lg:flex w-12 h-12 glass-panel rounded-xl items-center justify-center text-primary/70 border-primary/20"
         >
-          <Layers size={20} />
+          <BarChart2 size={20} />
         </motion.div>
       </motion.div>
 

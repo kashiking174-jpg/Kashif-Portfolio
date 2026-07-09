@@ -4,25 +4,25 @@ import { RevealText } from '@/components/effects/RevealText';
 
 const experience = [
   {
-    role: 'Freelance Graphic Designer',
+    role: 'Freelance Digital Marketing Specialist',
     org: 'Self-Employed',
     period: '2021 — Present',
     description:
-      'Delivering branding, logo design, social media graphics, and photo & video editing for clients across various industries, worldwide.',
+      'Managing end-to-end digital marketing for clients across Pakistan and internationally — Facebook & Instagram Ads, Google Ads, SEO, content strategy, and social media management across various industries.',
   },
   {
-    role: 'Graphic Designer',
-    org: 'Creative Studio',
+    role: 'Social Media Manager',
+    org: 'Digital Marketing Agency',
     period: '2019 — 2021',
     description:
-      'Designed brand identities, marketing collateral, and social media campaigns for local and regional businesses.',
+      'Led social media strategy and paid advertising campaigns for a portfolio of local and regional brands, growing organic reach and improving ad performance through data-driven optimizations.',
   },
   {
-    role: 'Junior Designer',
-    org: 'Design Agency',
+    role: 'Marketing Assistant',
+    org: 'Marketing Firm',
     period: '2018 — 2019',
     description:
-      'Assisted senior designers on logo design, print layouts, and photo retouching for a range of client projects.',
+      'Assisted senior marketers with content creation, campaign reporting, audience research, and scheduling across social media platforms for multiple client accounts.',
   },
 ];
 
@@ -45,8 +45,8 @@ export function Experience() {
             </RevealText>
           </h2>
           <p className="text-lg text-muted-foreground">
-            A track record of delivering creative work that helps brands
-            connect with their audience.
+            A track record of delivering measurable digital marketing results
+            that help brands grow their online presence and revenue.
           </p>
         </motion.div>
 

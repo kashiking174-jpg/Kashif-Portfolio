@@ -2,9 +2,18 @@ import { motion } from 'framer-motion';
 import { RevealText } from '@/components/effects/RevealText';
 
 const skills = [
-  { category: 'Design Tools', items: ['Adobe Photoshop', 'Adobe Illustrator', 'Canva', 'Figma'] },
-  { category: 'Media', items: ['Photo Editing', 'Video Editing'] },
-  { category: 'Branding', items: ['Brand Identity', 'Logo Design'] },
+  {
+    category: 'Paid Advertising',
+    items: ['Meta Ads Manager', 'Google Ads'],
+  },
+  {
+    category: 'SEO & Analytics',
+    items: ['Google Analytics', 'SEO', 'Social Media Marketing'],
+  },
+  {
+    category: 'Content & Design',
+    items: ['Content Strategy', 'Canva', 'Adobe Photoshop'],
+  },
 ];
 
 export function Skills() {
@@ -23,12 +32,12 @@ export function Skills() {
         >
           <h2 className="text-3xl md:text-5xl font-serif font-bold mb-6">
             <RevealText>
-              Creative <span className="text-primary text-glow">Arsenal</span>
+              Marketing <span className="text-primary text-glow">Toolkit</span>
             </RevealText>
           </h2>
           <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
-            A curated toolkit of design software and disciplines, mastered to 
-            build polished and professional visual work.
+            A focused set of platforms, tools, and disciplines used to plan,
+            execute, and measure high-performing digital marketing campaigns.
           </p>
         </motion.div>
 

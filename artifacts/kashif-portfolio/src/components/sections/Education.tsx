@@ -4,25 +4,25 @@ import { RevealText } from '@/components/effects/RevealText';
 
 const education = [
   {
-    degree: 'Diploma in Graphic Design',
-    institute: 'National Institute of Design',
-    period: '2017 — 2018',
+    degree: 'Google Digital Marketing Certification',
+    institute: 'Google — Coursera',
+    period: '2020',
     description:
-      'Studied visual communication, typography, and digital design fundamentals across print and digital media.',
+      'Completed Google\'s professional certification covering search advertising, analytics, SEO, display, email, and social media marketing fundamentals.',
   },
   {
-    degree: 'Certification in Adobe Creative Suite',
-    institute: 'Online Certification',
-    period: '2018',
+    degree: 'Meta Blueprint Certification',
+    institute: 'Meta (Facebook)',
+    period: '2021',
     description:
-      'Advanced training in Adobe Photoshop and Illustrator, focused on branding, photo editing, and layout design.',
+      'Certified in Facebook & Instagram advertising — covering campaign structure, audience targeting, ad creative, performance measurement, and optimization strategies.',
   },
   {
     degree: 'Intermediate (Pre-Engineering)',
     institute: 'Board of Intermediate & Secondary Education',
     period: '2015 — 2017',
     description:
-      'Completed higher secondary education with a foundation in analytical and technical thinking.',
+      'Completed higher secondary education with a strong foundation in analytical and structured thinking.',
   },
 ];
 
@@ -41,12 +41,12 @@ export function Education() {
         >
           <h2 className="text-3xl md:text-5xl font-serif font-bold mb-6">
             <RevealText>
-              Education &amp; <span className="text-primary text-glow">Training</span>
+              Education &amp; <span className="text-primary text-glow">Certifications</span>
             </RevealText>
           </h2>
           <p className="text-lg text-muted-foreground">
-            The foundation and continued learning behind every design
-            decision.
+            The credentials and continued learning that back every campaign
+            and marketing decision.
           </p>
         </motion.div>
 

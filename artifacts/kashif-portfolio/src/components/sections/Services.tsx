@@ -1,37 +1,37 @@
 import { motion } from 'framer-motion';
-import { Palette, PenTool, Sparkles, Share2, ImageIcon, Video } from 'lucide-react';
+import { Share2, Target, Search, TrendingUp, FileText, Mail } from 'lucide-react';
 import { RevealText } from '@/components/effects/RevealText';
 
 const services = [
   {
-    icon: <Palette size={32} />,
-    title: 'Graphic Design',
-    description: 'Crafting modern, clean visuals across print and digital media that communicate a brand\'s message with clarity and impact.',
-  },
-  {
-    icon: <PenTool size={32} />,
-    title: 'Logo Design',
-    description: 'Designing distinctive, memorable logos that capture the essence of a brand and stand out across every touchpoint.',
-  },
-  {
-    icon: <Sparkles size={32} />,
-    title: 'Brand Identity',
-    description: 'Building cohesive visual identity systems — color, typography, and imagery — that give a business a consistent, professional presence.',
-  },
-  {
     icon: <Share2 size={32} />,
-    title: 'Social Media Design',
-    description: 'Creating scroll-stopping social content and templates that keep a brand\'s feed sharp, consistent, and on-message.',
+    title: 'Social Media Marketing',
+    description: 'Building engaged communities and consistent brand presence across Facebook, Instagram, TikTok, and LinkedIn — with strategies that convert followers into customers.',
   },
   {
-    icon: <ImageIcon size={32} />,
-    title: 'Photo Editing',
-    description: 'Retouching and enhancing photography with precise color grading and detail work to produce polished, professional imagery.',
+    icon: <Target size={32} />,
+    title: 'Facebook & Instagram Ads',
+    description: 'Running targeted Meta ad campaigns that reach the right audience, generate quality leads, and deliver a strong return on every dollar spent.',
   },
   {
-    icon: <Video size={32} />,
-    title: 'Video Editing',
-    description: 'Editing and assembling engaging video content — cuts, transitions, color, and pacing — tailored for social and marketing use.',
+    icon: <Search size={32} />,
+    title: 'Google Ads',
+    description: 'Managing high-intent search and display campaigns on Google to capture demand at the right moment and drive measurable traffic and conversions.',
+  },
+  {
+    icon: <TrendingUp size={32} />,
+    title: 'Search Engine Optimization (SEO)',
+    description: 'Improving organic search rankings through on-page optimization, keyword research, and content strategy that brings long-term, sustainable traffic.',
+  },
+  {
+    icon: <FileText size={32} />,
+    title: 'Content Marketing',
+    description: 'Creating compelling content — blogs, captions, scripts, and graphics — that educates your audience, builds trust, and supports every stage of the funnel.',
+  },
+  {
+    icon: <Mail size={32} />,
+    title: 'Email Marketing',
+    description: 'Designing and executing email campaigns and automations that nurture leads, re-engage customers, and drive repeat business with precision targeting.',
   },
 ];
 
@@ -68,8 +68,8 @@ export function Services() {
               </RevealText>
             </h2>
             <p className="text-lg text-muted-foreground">
-              Comprehensive design solutions crafted with precision. 
-              Delivering polished visuals from first concept to final export.
+              Full-spectrum digital marketing services designed to grow your
+              online presence, attract the right audience, and drive real results.
             </p>
           </div>
         </div>
