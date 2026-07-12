@@ -25,7 +25,7 @@ export function Footer() {
           <a href="tel:+923030365544" aria-label="Phone" className="w-10 h-10 rounded-full glass-panel flex items-center justify-center text-muted-foreground hover:text-primary hover:shadow-[0_0_15px_rgba(0,240,255,0.3)] transition-all">
             <Phone size={20} />
           </a>
-          <a href="https://instagram.com/kashif.f1" target="_blank" rel="noopener noreferrer" aria-label="Instagram" className="w-10 h-10 rounded-full glass-panel flex items-center justify-center text-muted-foreground hover:text-primary hover:shadow-[0_0_15px_rgba(0,240,255,0.3)] transition-all">
+          <a href="https://instagram.com/kashi.f1" target="_blank" rel="noopener noreferrer" aria-label="Instagram" className="w-10 h-10 rounded-full glass-panel flex items-center justify-center text-muted-foreground hover:text-primary hover:shadow-[0_0_15px_rgba(0,240,255,0.3)] transition-all">
             <Instagram size={20} />
           </a>
         </div>

@@ -84,8 +84,8 @@ export function Contact() {
                 </div>
                 <div>
                   <h4 className="text-sm tracking-widest uppercase text-muted-foreground mb-1">Instagram</h4>
-                  <a href="https://instagram.com/kashif.f1" target="_blank" rel="noopener noreferrer" className="text-lg text-foreground hover:text-primary transition-colors">
-                    @kashif.f1
+                  <a href="https://instagram.com/kashi.f1" target="_blank" rel="noopener noreferrer" className="text-lg text-foreground hover:text-primary transition-colors">
+                    @kashi.f1
                   </a>
                 </div>
               </div>
